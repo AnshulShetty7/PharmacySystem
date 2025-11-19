@@ -8,7 +8,7 @@
     <style>
         /* Custom styles */
         body {
-            background-image: url('https://example.com/path-to-your-background-image.jpg');
+            background-image: url('/images/img_1.png');
             background-size: cover;
             background-repeat: no-repeat;
             background-opacity: 0.905; /* Adjust opacity (0 to 1) */
@@ -40,7 +40,7 @@
 </head>
 <body>
     <div class="container">
-        <img src="https://seeklogo.com/images/P/pharmacy-logo-4729C66E18-seeklogo.com.png" alt="Pharmacy Logo" class="logo"> <!-- Add your logo image -->
+        <img src="/images/img.png" alt="Pharmacy Logo" class="logo"> <!-- Add your logo image -->
         <h2 class="text-center mb-5">Update Supplier Detail</h2>
         <form method="post" th:action="@{/supplier/edit}" th:object="${supplierDTO}" class="mt-4">
 		    <div class="mb-3 row">
